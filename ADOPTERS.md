@@ -42,6 +42,7 @@ FDO community, we encourage you to add yourself to this list.
 | Example Organization   | FDO interoperability testing | Development / Testing | 2026  | @github-user | <https://example.com> |
 | Open Horizon | Edge device onboarding to Open Horizon management hubs; currently supports FDO specification version 1.x using the Java SDK, with remote and self-hosted rendezvous server instances | Production | 2020 | @joewxboy or @dlarson04 | [LF Edge Open Horizon](https://lfedge.org/projects/open-horizon/) |
 | IBM | OEM and ODM automated ownership transfer and provisioning; supports Java-based FDO 1.x SDK and rv servers | Production | 2021 | @joewxboy | [IBM Edge Application Manager](https://www.ibm.com/docs/en/eam/5.0.x?topic=overview-ieam) |
+| Red Hat | RPMs for FDO client and server implementation; supports FDO 1.x using the go-fdo library | Production | 2026 | @runcom | [Understand FDO architecture and system concepts](https://docs.redhat.com/it/documentation/red_hat_enterprise_linux/10/deploy-understand_fdo_architecture_and_system_concepts) |
 
 ### Adoption stages
 
